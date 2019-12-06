@@ -1,1 +1,1 @@
-Project Mobile
+# Amazigh App
